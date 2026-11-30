@@ -5,7 +5,7 @@ tags:
 repo: HKUDS/CLI-Anything
 language: Python
 first_seen: 2026-09-24
-appearances: 18
+appearances: 19
 ---
 
 # HKUDS/CLI-Anything
@@ -14,6 +14,7 @@ appearances: 18
 
 ## 详细介绍历史
 
+- [[2026-11-30/articles/03-HKUDS__CLI-Anything|2026-11-30]]
 - [[2026-11-29/articles/03-HKUDS__CLI-Anything|2026-11-29]]
 - [[2026-11-28/articles/03-HKUDS__CLI-Anything|2026-11-28]]
 - [[2026-11-27/articles/03-HKUDS__CLI-Anything|2026-11-27]]
@@ -35,6 +36,7 @@ appearances: 18
 
 ## 上榜历史
 
+- [[2026-11-30/daily|2026-11-30]] — 724 stars
 - [[2026-11-29/daily|2026-11-29]] — 561 stars
 - [[2026-11-28/daily|2026-11-28]] — 666 stars
 - [[2026-11-27/daily|2026-11-27]] — 746 stars

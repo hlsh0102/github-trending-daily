@@ -5,7 +5,7 @@ tags:
 repo: mvanhorn/last30days-skill
 language: Python
 first_seen: 2026-06-06
-appearances: 24
+appearances: 25
 ---
 
 # mvanhorn/last30days-skill
@@ -14,6 +14,7 @@ appearances: 24
 
 ## 详细介绍历史
 
+- [[2026-11-30/articles/10-mvanhorn__last30days-skill|2026-11-30]]
 - [[2026-11-29/articles/10-mvanhorn__last30days-skill|2026-11-29]]
 - [[2026-11-28/articles/10-mvanhorn__last30days-skill|2026-11-28]]
 - [[2026-11-27/articles/10-mvanhorn__last30days-skill|2026-11-27]]
@@ -41,6 +42,7 @@ appearances: 24
 
 ## 上榜历史
 
+- [[2026-11-30/daily|2026-11-30]] — 768 stars
 - [[2026-11-29/daily|2026-11-29]] — 513 stars
 - [[2026-11-28/daily|2026-11-28]] — 675 stars
 - [[2026-11-27/daily|2026-11-27]] — 759 stars

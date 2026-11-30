@@ -5,7 +5,7 @@ tags:
 repo: nginx/nginx
 language: C
 first_seen: 2026-06-07
-appearances: 11
+appearances: 12
 ---
 
 # nginx/nginx
@@ -14,6 +14,7 @@ appearances: 11
 
 ## 详细介绍历史
 
+- [[2026-11-30/articles/07-nginx__nginx|2026-11-30]]
 - [[2026-11-29/articles/07-nginx__nginx|2026-11-29]]
 - [[2026-11-28/articles/07-nginx__nginx|2026-11-28]]
 - [[2026-11-27/articles/07-nginx__nginx|2026-11-27]]
@@ -28,6 +29,7 @@ appearances: 11
 
 ## 上榜历史
 
+- [[2026-11-30/daily|2026-11-30]] — 145 stars
 - [[2026-11-29/daily|2026-11-29]] — 135 stars
 - [[2026-11-28/daily|2026-11-28]] — 146 stars
 - [[2026-11-27/daily|2026-11-27]] — 150 stars
