@@ -5,7 +5,7 @@ tags:
 repo: cathrynlavery/diagram-design
 language: HTML
 first_seen: 2026-08-12
-appearances: 24
+appearances: 25
 ---
 
 # cathrynlavery/diagram-design
@@ -14,6 +14,7 @@ appearances: 24
 
 ## 详细介绍历史
 
+- [[2026-12-01/articles/09-cathrynlavery__diagram-design|2026-12-01]]
 - [[2026-11-30/articles/09-cathrynlavery__diagram-design|2026-11-30]]
 - [[2026-11-29/articles/09-cathrynlavery__diagram-design|2026-11-29]]
 - [[2026-11-28/articles/09-cathrynlavery__diagram-design|2026-11-28]]
@@ -41,6 +42,7 @@ appearances: 24
 
 ## 上榜历史
 
+- [[2026-12-01/daily|2026-12-01]] — 893 stars
 - [[2026-11-30/daily|2026-11-30]] — 685 stars
 - [[2026-11-29/daily|2026-11-29]] — 495 stars
 - [[2026-11-28/daily|2026-11-28]] — 725 stars

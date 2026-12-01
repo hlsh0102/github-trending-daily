@@ -5,7 +5,7 @@ tags:
 repo: firecrawl/firecrawl
 language: TypeScript
 first_seen: 2026-08-11
-appearances: 12
+appearances: 13
 ---
 
 # firecrawl/firecrawl
@@ -14,6 +14,7 @@ appearances: 12
 
 ## 详细介绍历史
 
+- [[2026-12-01/articles/06-firecrawl__firecrawl|2026-12-01]]
 - [[2026-11-30/articles/06-firecrawl__firecrawl|2026-11-30]]
 - [[2026-11-29/articles/06-firecrawl__firecrawl|2026-11-29]]
 - [[2026-11-28/articles/06-firecrawl__firecrawl|2026-11-28]]
@@ -29,6 +30,7 @@ appearances: 12
 
 ## 上榜历史
 
+- [[2026-12-01/daily|2026-12-01]] — 814 stars
 - [[2026-11-30/daily|2026-11-30]] — 796 stars
 - [[2026-11-29/daily|2026-11-29]] — 717 stars
 - [[2026-11-28/daily|2026-11-28]] — 822 stars

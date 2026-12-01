@@ -5,7 +5,7 @@ tags:
 repo: elementalsouls/Claude-BugHunter
 language: Python
 first_seen: 2026-11-16
-appearances: 14
+appearances: 15
 ---
 
 # elementalsouls/Claude-BugHunter
@@ -14,6 +14,7 @@ appearances: 14
 
 ## 详细介绍历史
 
+- [[2026-12-01/articles/01-elementalsouls__Claude-BugHunter|2026-12-01]]
 - [[2026-11-30/articles/01-elementalsouls__Claude-BugHunter|2026-11-30]]
 - [[2026-11-29/articles/01-elementalsouls__Claude-BugHunter|2026-11-29]]
 - [[2026-11-28/articles/01-elementalsouls__Claude-BugHunter|2026-11-28]]
@@ -31,6 +32,7 @@ appearances: 14
 
 ## 上榜历史
 
+- [[2026-12-01/daily|2026-12-01]] — 1590 stars
 - [[2026-11-30/daily|2026-11-30]] — 1514 stars
 - [[2026-11-29/daily|2026-11-29]] — 1367 stars
 - [[2026-11-28/daily|2026-11-28]] — 1608 stars
