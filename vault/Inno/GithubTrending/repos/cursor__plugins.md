@@ -5,7 +5,7 @@ tags:
 repo: cursor/plugins
 language: TypeScript
 first_seen: 2026-05-30
-appearances: 23
+appearances: 24
 ---
 
 # cursor/plugins
@@ -14,6 +14,7 @@ appearances: 23
 
 ## 详细介绍历史
 
+- [[2026-12-03/articles/05-cursor__plugins|2026-12-03]]
 - [[2026-12-01/articles/05-cursor__plugins|2026-12-01]]
 - [[2026-11-30/articles/05-cursor__plugins|2026-11-30]]
 - [[2026-11-29/articles/05-cursor__plugins|2026-11-29]]
@@ -40,6 +41,7 @@ appearances: 23
 
 ## 上榜历史
 
+- [[2026-12-03/daily|2026-12-03]] — 232 stars
 - [[2026-12-01/daily|2026-12-01]] — 231 stars
 - [[2026-11-30/daily|2026-11-30]] — 249 stars
 - [[2026-11-29/daily|2026-11-29]] — 215 stars
