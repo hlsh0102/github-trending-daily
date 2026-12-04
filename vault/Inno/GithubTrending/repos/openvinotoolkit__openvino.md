@@ -5,7 +5,7 @@ tags:
 repo: openvinotoolkit/openvino
 language: C++
 first_seen: 2026-11-20
-appearances: 13
+appearances: 14
 ---
 
 # openvinotoolkit/openvino
@@ -14,6 +14,7 @@ appearances: 13
 
 ## 详细介绍历史
 
+- [[2026-12-04/articles/08-openvinotoolkit__openvino|2026-12-04]]
 - [[2026-12-03/articles/08-openvinotoolkit__openvino|2026-12-03]]
 - [[2026-12-01/articles/08-openvinotoolkit__openvino|2026-12-01]]
 - [[2026-11-30/articles/08-openvinotoolkit__openvino|2026-11-30]]
@@ -30,6 +31,7 @@ appearances: 13
 
 ## 上榜历史
 
+- [[2026-12-04/daily|2026-12-04]] — 126 stars
 - [[2026-12-03/daily|2026-12-03]] — 157 stars
 - [[2026-12-01/daily|2026-12-01]] — 165 stars
 - [[2026-11-30/daily|2026-11-30]] — 144 stars

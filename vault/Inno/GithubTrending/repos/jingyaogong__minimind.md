@@ -5,7 +5,7 @@ tags:
 repo: jingyaogong/minimind
 language: Python
 first_seen: 2026-09-01
-appearances: 15
+appearances: 16
 ---
 
 # jingyaogong/minimind
@@ -14,6 +14,7 @@ appearances: 15
 
 ## 详细介绍历史
 
+- [[2026-12-04/articles/04-jingyaogong__minimind|2026-12-04]]
 - [[2026-12-03/articles/04-jingyaogong__minimind|2026-12-03]]
 - [[2026-12-01/articles/04-jingyaogong__minimind|2026-12-01]]
 - [[2026-11-30/articles/04-jingyaogong__minimind|2026-11-30]]
@@ -32,6 +33,7 @@ appearances: 15
 
 ## 上榜历史
 
+- [[2026-12-04/daily|2026-12-04]] — 513 stars
 - [[2026-12-03/daily|2026-12-03]] — 557 stars
 - [[2026-12-01/daily|2026-12-01]] — 696 stars
 - [[2026-11-30/daily|2026-11-30]] — 683 stars
