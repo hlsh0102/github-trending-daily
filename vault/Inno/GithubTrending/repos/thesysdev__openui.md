@@ -5,7 +5,7 @@ tags:
 repo: thesysdev/openui
 language: TypeScript
 first_seen: 2026-12-05
-appearances: 1
+appearances: 2
 ---
 
 # thesysdev/openui
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-06/articles/09-thesysdev__openui|2026-12-06]]
 - [[2026-12-05/articles/03-thesysdev__openui|2026-12-05]]
 
 ## 上榜历史
 
+- [[2026-12-06/daily|2026-12-06]] — 964 stars
 - [[2026-12-05/daily|2026-12-05]] — 231 stars

@@ -5,7 +5,7 @@ tags:
 repo: ggml-org/llama.cpp
 language: C++
 first_seen: 2026-06-08
-appearances: 1
+appearances: 2
 ---
 
 # ggml-org/llama.cpp
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-06/articles/07-ggml-org__llama.cpp|2026-12-06]]
 - [[2026-06-08/articles/09-ggml-org__llama.cpp|2026-06-08]]
 
 ## 上榜历史
 
+- [[2026-12-06/daily|2026-12-06]] — 173 stars
 - [[2026-06-08/daily|2026-06-08]] — 158 stars
