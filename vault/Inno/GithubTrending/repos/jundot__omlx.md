@@ -5,7 +5,7 @@ tags:
 repo: jundot/omlx
 language: Python
 first_seen: 2026-08-18
-appearances: 4
+appearances: 5
 ---
 
 # jundot/omlx
@@ -14,6 +14,7 @@ appearances: 4
 
 ## 详细介绍历史
 
+- [[2026-12-07/articles/04-jundot__omlx|2026-12-07]]
 - [[2026-12-06/articles/02-jundot__omlx|2026-12-06]]
 - [[2026-08-20/articles/08-jundot__omlx|2026-08-20]]
 - [[2026-08-19/articles/10-jundot__omlx|2026-08-19]]
@@ -21,6 +22,7 @@ appearances: 4
 
 ## 上榜历史
 
+- [[2026-12-07/daily|2026-12-07]] — 305 stars
 - [[2026-12-06/daily|2026-12-06]] — 81 stars
 - [[2026-08-20/daily|2026-08-20]] — 472 stars
 - [[2026-08-19/daily|2026-08-19]] — 370 stars
