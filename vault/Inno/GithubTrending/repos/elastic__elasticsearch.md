@@ -5,7 +5,7 @@ tags:
 repo: elastic/elasticsearch
 language: Java
 first_seen: 2026-07-04
-appearances: 1
+appearances: 2
 ---
 
 # elastic/elasticsearch
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-08/articles/09-elastic__elasticsearch|2026-12-08]]
 - [[2026-07-04/articles/04-elastic__elasticsearch|2026-07-04]]
 
 ## 上榜历史
 
+- [[2026-12-08/daily|2026-12-08]] — 40 stars
 - [[2026-07-04/daily|2026-07-04]] — 91 stars

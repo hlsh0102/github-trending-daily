@@ -5,7 +5,7 @@ tags:
 repo: rohitg00/ai-engineering-from-scratch
 language: Python
 first_seen: 2026-05-27
-appearances: 11
+appearances: 12
 ---
 
 # rohitg00/ai-engineering-from-scratch
@@ -14,6 +14,7 @@ appearances: 11
 
 ## 详细介绍历史
 
+- [[2026-12-08/articles/07-rohitg00__ai-engineering-from-scratch|2026-12-08]]
 - [[2026-09-30/articles/10-rohitg00__ai-engineering-from-scratch|2026-09-30]]
 - [[2026-09-27/articles/06-rohitg00__ai-engineering-from-scratch|2026-09-27]]
 - [[2026-09-25/articles/01-rohitg00__ai-engineering-from-scratch|2026-09-25]]
@@ -28,6 +29,7 @@ appearances: 11
 
 ## 上榜历史
 
+- [[2026-12-08/daily|2026-12-08]] — 219 stars
 - [[2026-09-30/daily|2026-09-30]] — 786 stars
 - [[2026-09-27/daily|2026-09-27]] — 827 stars
 - [[2026-09-25/daily|2026-09-25]] — 347 stars

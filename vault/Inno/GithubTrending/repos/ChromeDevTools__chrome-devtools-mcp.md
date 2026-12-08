@@ -5,7 +5,7 @@ tags:
 repo: ChromeDevTools/chrome-devtools-mcp
 language: TypeScript
 first_seen: 2026-07-03
-appearances: 8
+appearances: 9
 ---
 
 # ChromeDevTools/chrome-devtools-mcp
@@ -14,6 +14,7 @@ appearances: 8
 
 ## 详细介绍历史
 
+- [[2026-12-08/articles/01-ChromeDevTools__chrome-devtools-mcp|2026-12-08]]
 - [[2026-12-07/articles/07-ChromeDevTools__chrome-devtools-mcp|2026-12-07]]
 - [[2026-12-05/articles/10-ChromeDevTools__chrome-devtools-mcp|2026-12-05]]
 - [[2026-11-16/articles/05-ChromeDevTools__chrome-devtools-mcp|2026-11-16]]
@@ -25,6 +26,7 @@ appearances: 8
 
 ## 上榜历史
 
+- [[2026-12-08/daily|2026-12-08]] — 400 stars
 - [[2026-12-07/daily|2026-12-07]] — 432 stars
 - [[2026-12-05/daily|2026-12-05]] — 158 stars
 - [[2026-11-16/daily|2026-11-16]] — 717 stars
