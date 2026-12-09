@@ -5,7 +5,7 @@ tags:
 repo: unslothai/unsloth
 language: Python
 first_seen: 2026-08-14
-appearances: 4
+appearances: 5
 ---
 
 # unslothai/unsloth
@@ -14,6 +14,7 @@ appearances: 4
 
 ## 详细介绍历史
 
+- [[2026-12-09/articles/04-unslothai__unsloth|2026-12-09]]
 - [[2026-12-07/articles/09-unslothai__unsloth|2026-12-07]]
 - [[2026-12-06/articles/03-unslothai__unsloth|2026-12-06]]
 - [[2026-08-16/articles/05-unslothai__unsloth|2026-08-16]]
@@ -21,6 +22,7 @@ appearances: 4
 
 ## 上榜历史
 
+- [[2026-12-09/daily|2026-12-09]] — 344 stars
 - [[2026-12-07/daily|2026-12-07]] — 483 stars
 - [[2026-12-06/daily|2026-12-06]] — 181 stars
 - [[2026-08-16/daily|2026-08-16]] — 434 stars

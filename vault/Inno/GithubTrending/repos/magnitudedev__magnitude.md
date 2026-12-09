@@ -5,7 +5,7 @@ tags:
 repo: magnitudedev/magnitude
 language: TypeScript
 first_seen: 2026-09-05
-appearances: 1
+appearances: 2
 ---
 
 # magnitudedev/magnitude
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-09/articles/02-magnitudedev__magnitude|2026-12-09]]
 - [[2026-09-05/articles/09-magnitudedev__magnitude|2026-09-05]]
 
 ## 上榜历史
 
+- [[2026-12-09/daily|2026-12-09]] — 1585 stars
 - [[2026-09-05/daily|2026-09-05]] — 391 stars
