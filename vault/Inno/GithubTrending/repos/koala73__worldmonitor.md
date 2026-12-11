@@ -5,7 +5,7 @@ tags:
 repo: koala73/worldmonitor
 language: TypeScript
 first_seen: 2026-06-20
-appearances: 8
+appearances: 9
 ---
 
 # koala73/worldmonitor
@@ -14,6 +14,7 @@ appearances: 8
 
 ## 详细介绍历史
 
+- [[2026-12-11/articles/04-koala73__worldmonitor|2026-12-11]]
 - [[2026-12-10/articles/09-koala73__worldmonitor|2026-12-10]]
 - [[2026-07-25/articles/02-koala73__worldmonitor|2026-07-25]]
 - [[2026-07-24/articles/02-koala73__worldmonitor|2026-07-24]]
@@ -25,6 +26,7 @@ appearances: 8
 
 ## 上榜历史
 
+- [[2026-12-11/daily|2026-12-11]] — 673 stars
 - [[2026-12-10/daily|2026-12-10]] — 357 stars
 - [[2026-07-25/daily|2026-07-25]] — 2184 stars
 - [[2026-07-24/daily|2026-07-24]] — 3175 stars

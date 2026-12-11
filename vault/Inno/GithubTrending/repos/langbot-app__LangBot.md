@@ -5,7 +5,7 @@ tags:
 repo: langbot-app/LangBot
 language: Python
 first_seen: 2026-12-09
-appearances: 2
+appearances: 3
 ---
 
 # langbot-app/LangBot
@@ -14,10 +14,12 @@ appearances: 2
 
 ## 详细介绍历史
 
+- [[2026-12-11/articles/03-langbot-app__LangBot|2026-12-11]]
 - [[2026-12-10/articles/01-langbot-app__LangBot|2026-12-10]]
 - [[2026-12-09/articles/09-langbot-app__LangBot|2026-12-09]]
 
 ## 上榜历史
 
+- [[2026-12-11/daily|2026-12-11]] — 1555 stars
 - [[2026-12-10/daily|2026-12-10]] — 845 stars
 - [[2026-12-09/daily|2026-12-09]] — 282 stars
