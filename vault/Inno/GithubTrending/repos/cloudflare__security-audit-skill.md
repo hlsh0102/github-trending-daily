@@ -5,7 +5,7 @@ tags:
 repo: cloudflare/security-audit-skill
 language: JavaScript
 first_seen: 2026-09-17
-appearances: 11
+appearances: 12
 ---
 
 # cloudflare/security-audit-skill
@@ -14,6 +14,7 @@ appearances: 11
 
 ## 详细介绍历史
 
+- [[2026-12-13/articles/03-cloudflare__security-audit-skill|2026-12-13]]
 - [[2026-12-12/articles/06-cloudflare__security-audit-skill|2026-12-12]]
 - [[2026-12-11/articles/02-cloudflare__security-audit-skill|2026-12-11]]
 - [[2026-10-26/articles/10-cloudflare__security-audit-skill|2026-10-26]]
@@ -28,6 +29,7 @@ appearances: 11
 
 ## 上榜历史
 
+- [[2026-12-13/daily|2026-12-13]] — 835 stars
 - [[2026-12-12/daily|2026-12-12]] — 1418 stars
 - [[2026-12-11/daily|2026-12-11]] — 453 stars
 - [[2026-10-26/daily|2026-10-26]] — 2878 stars

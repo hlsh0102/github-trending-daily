@@ -5,7 +5,7 @@ tags:
 repo: MervinPraison/PraisonAI
 language: Python
 first_seen: 2026-12-11
-appearances: 1
+appearances: 2
 ---
 
 # MervinPraison/PraisonAI
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-13/articles/10-MervinPraison__PraisonAI|2026-12-13]]
 - [[2026-12-11/articles/09-MervinPraison__PraisonAI|2026-12-11]]
 
 ## 上榜历史
 
+- [[2026-12-13/daily|2026-12-13]] — 27 stars
 - [[2026-12-11/daily|2026-12-11]] — 24 stars

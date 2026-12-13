@@ -5,7 +5,7 @@ tags:
 repo: DietrichGebert/ponytail
 language: JavaScript
 first_seen: 2026-08-27
-appearances: 14
+appearances: 15
 ---
 
 # DietrichGebert/ponytail
@@ -14,6 +14,7 @@ appearances: 14
 
 ## 详细介绍历史
 
+- [[2026-12-13/articles/02-DietrichGebert__ponytail|2026-12-13]]
 - [[2026-12-12/articles/10-DietrichGebert__ponytail|2026-12-12]]
 - [[2026-12-11/articles/10-DietrichGebert__ponytail|2026-12-11]]
 - [[2026-10-22/articles/05-DietrichGebert__ponytail|2026-10-22]]
@@ -31,6 +32,7 @@ appearances: 14
 
 ## 上榜历史
 
+- [[2026-12-13/daily|2026-12-13]] — 1323 stars
 - [[2026-12-12/daily|2026-12-12]] — 1110 stars
 - [[2026-12-11/daily|2026-12-11]] — 645 stars
 - [[2026-10-22/daily|2026-10-22]] — 2079 stars
