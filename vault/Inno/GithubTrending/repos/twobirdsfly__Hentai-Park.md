@@ -5,7 +5,7 @@ tags:
 repo: twobirdsfly/Hentai-Park
 language: TypeScript
 first_seen: 2026-12-13
-appearances: 1
+appearances: 2
 ---
 
 # twobirdsfly/Hentai-Park
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-14/articles/07-twobirdsfly__Hentai-Park|2026-12-14]]
 - [[2026-12-13/articles/04-twobirdsfly__Hentai-Park|2026-12-13]]
 
 ## 上榜历史
 
+- [[2026-12-14/daily|2026-12-14]] — 3388 stars
 - [[2026-12-13/daily|2026-12-13]] — 1651 stars

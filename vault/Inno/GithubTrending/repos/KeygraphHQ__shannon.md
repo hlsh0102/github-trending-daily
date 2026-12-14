@@ -5,7 +5,7 @@ tags:
 repo: KeygraphHQ/shannon
 language: TypeScript
 first_seen: 2026-12-13
-appearances: 1
+appearances: 2
 ---
 
 # KeygraphHQ/shannon
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-14/articles/09-KeygraphHQ__shannon|2026-12-14]]
 - [[2026-12-13/articles/06-KeygraphHQ__shannon|2026-12-13]]
 
 ## 上榜历史
 
+- [[2026-12-14/daily|2026-12-14]] — 672 stars
 - [[2026-12-13/daily|2026-12-13]] — 78 stars

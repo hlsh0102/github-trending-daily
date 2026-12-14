@@ -5,7 +5,7 @@ tags:
 repo: mksglu/context-mode
 language: TypeScript
 first_seen: 2026-09-08
-appearances: 12
+appearances: 13
 ---
 
 # mksglu/context-mode
@@ -14,6 +14,7 @@ appearances: 12
 
 ## 详细介绍历史
 
+- [[2026-12-14/articles/02-mksglu__context-mode|2026-12-14]]
 - [[2026-12-13/articles/01-mksglu__context-mode|2026-12-13]]
 - [[2026-12-12/articles/01-mksglu__context-mode|2026-12-12]]
 - [[2026-12-11/articles/01-mksglu__context-mode|2026-12-11]]
@@ -29,6 +30,7 @@ appearances: 12
 
 ## 上榜历史
 
+- [[2026-12-14/daily|2026-12-14]] — 1524 stars
 - [[2026-12-13/daily|2026-12-13]] — 1067 stars
 - [[2026-12-12/daily|2026-12-12]] — 1273 stars
 - [[2026-12-11/daily|2026-12-11]] — 469 stars
