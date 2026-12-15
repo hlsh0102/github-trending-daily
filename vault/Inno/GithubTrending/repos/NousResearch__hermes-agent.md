@@ -5,7 +5,7 @@ tags:
 repo: NousResearch/hermes-agent
 language: Python
 first_seen: 2026-06-04
-appearances: 14
+appearances: 15
 ---
 
 # NousResearch/hermes-agent
@@ -14,6 +14,7 @@ appearances: 14
 
 ## 详细介绍历史
 
+- [[2026-12-15/articles/03-NousResearch__hermes-agent|2026-12-15]]
 - [[2026-12-14/articles/10-NousResearch__hermes-agent|2026-12-14]]
 - [[2026-12-13/articles/08-NousResearch__hermes-agent|2026-12-13]]
 - [[2026-12-12/articles/09-NousResearch__hermes-agent|2026-12-12]]
@@ -31,6 +32,7 @@ appearances: 14
 
 ## 上榜历史
 
+- [[2026-12-15/daily|2026-12-15]] — 671 stars
 - [[2026-12-14/daily|2026-12-14]] — 676 stars
 - [[2026-12-13/daily|2026-12-13]] — 579 stars
 - [[2026-12-12/daily|2026-12-12]] — 336 stars

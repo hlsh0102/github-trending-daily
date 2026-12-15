@@ -5,7 +5,7 @@ tags:
 repo: mattpocock/skills
 language: Shell
 first_seen: 2026-07-11
-appearances: 28
+appearances: 29
 ---
 
 # mattpocock/skills
@@ -14,6 +14,7 @@ appearances: 28
 
 ## 详细介绍历史
 
+- [[2026-12-15/articles/09-mattpocock__skills|2026-12-15]]
 - [[2026-12-06/articles/04-mattpocock__skills|2026-12-06]]
 - [[2026-12-05/articles/01-mattpocock__skills|2026-12-05]]
 - [[2026-11-06/articles/02-mattpocock__skills|2026-11-06]]
@@ -45,6 +46,7 @@ appearances: 28
 
 ## 上榜历史
 
+- [[2026-12-15/daily|2026-12-15]] — 904 stars
 - [[2026-12-06/daily|2026-12-06]] — 1125 stars
 - [[2026-12-05/daily|2026-12-05]] — 694 stars
 - [[2026-11-06/daily|2026-11-06]] — 2071 stars

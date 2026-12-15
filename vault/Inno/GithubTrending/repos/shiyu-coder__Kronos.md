@@ -5,7 +5,7 @@ tags:
 repo: shiyu-coder/Kronos
 language: Python
 first_seen: 2026-05-28
-appearances: 13
+appearances: 14
 ---
 
 # shiyu-coder/Kronos
@@ -14,6 +14,7 @@ appearances: 13
 
 ## 详细介绍历史
 
+- [[2026-12-15/articles/08-shiyu-coder__Kronos|2026-12-15]]
 - [[2026-12-13/articles/09-shiyu-coder__Kronos|2026-12-13]]
 - [[2026-11-03/articles/08-shiyu-coder__Kronos|2026-11-03]]
 - [[2026-11-02/articles/03-shiyu-coder__Kronos|2026-11-02]]
@@ -30,6 +31,7 @@ appearances: 13
 
 ## 上榜历史
 
+- [[2026-12-15/daily|2026-12-15]] — 109 stars
 - [[2026-12-13/daily|2026-12-13]] — 65 stars
 - [[2026-11-03/daily|2026-11-03]] — 857 stars
 - [[2026-11-02/daily|2026-11-02]] — 630 stars

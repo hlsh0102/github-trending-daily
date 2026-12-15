@@ -5,7 +5,7 @@ tags:
 repo: heygen-com/hyperframes
 language: TypeScript
 first_seen: 2026-06-23
-appearances: 6
+appearances: 7
 ---
 
 # heygen-com/hyperframes
@@ -14,6 +14,7 @@ appearances: 6
 
 ## 详细介绍历史
 
+- [[2026-12-15/articles/02-heygen-com__hyperframes|2026-12-15]]
 - [[2026-12-14/articles/01-heygen-com__hyperframes|2026-12-14]]
 - [[2026-10-03/articles/09-heygen-com__hyperframes|2026-10-03]]
 - [[2026-10-01/articles/10-heygen-com__hyperframes|2026-10-01]]
@@ -23,6 +24,7 @@ appearances: 6
 
 ## 上榜历史
 
+- [[2026-12-15/daily|2026-12-15]] — 3188 stars
 - [[2026-12-14/daily|2026-12-14]] — 2731 stars
 - [[2026-10-03/daily|2026-10-03]] — 580 stars
 - [[2026-10-01/daily|2026-10-01]] — 349 stars
