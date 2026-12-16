@@ -5,7 +5,7 @@ tags:
 repo: shanraisshan/claude-code-best-practice
 language: HTML
 first_seen: 2026-06-24
-appearances: 1
+appearances: 2
 ---
 
 # shanraisshan/claude-code-best-practice
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-16/articles/04-shanraisshan__claude-code-best-practice|2026-12-16]]
 - [[2026-06-24/articles/09-shanraisshan__claude-code-best-practice|2026-06-24]]
 
 ## 上榜历史
 
+- [[2026-12-16/daily|2026-12-16]] — 160 stars
 - [[2026-06-24/daily|2026-06-24]] — 344 stars

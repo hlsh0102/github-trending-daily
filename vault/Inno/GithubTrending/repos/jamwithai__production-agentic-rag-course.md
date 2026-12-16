@@ -5,7 +5,7 @@ tags:
 repo: jamwithai/production-agentic-rag-course
 language: Python
 first_seen: 2026-06-03
-appearances: 1
+appearances: 2
 ---
 
 # jamwithai/production-agentic-rag-course
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-16/articles/09-jamwithai__production-agentic-rag-course|2026-12-16]]
 - [[2026-06-03/articles/09-jamwithai__production-agentic-rag-course|2026-06-03]]
 
 ## 上榜历史
 
+- [[2026-12-16/daily|2026-12-16]] — 170 stars
 - [[2026-06-03/daily|2026-06-03]] — 30 stars

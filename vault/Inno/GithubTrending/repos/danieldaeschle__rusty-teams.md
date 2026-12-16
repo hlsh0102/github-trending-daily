@@ -5,7 +5,7 @@ tags:
 repo: danieldaeschle/rusty-teams
 language: Rust
 first_seen: 2026-12-15
-appearances: 1
+appearances: 2
 ---
 
 # danieldaeschle/rusty-teams
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-16/articles/02-danieldaeschle__rusty-teams|2026-12-16]]
 - [[2026-12-15/articles/10-danieldaeschle__rusty-teams|2026-12-15]]
 
 ## 上榜历史
 
+- [[2026-12-16/daily|2026-12-16]] — 830 stars
 - [[2026-12-15/daily|2026-12-15]] — 616 stars
