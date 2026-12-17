@@ -5,7 +5,7 @@ tags:
 repo: openai/plugins
 language: JavaScript
 first_seen: 2026-06-07
-appearances: 5
+appearances: 6
 ---
 
 # openai/plugins
@@ -14,6 +14,7 @@ appearances: 5
 
 ## 详细介绍历史
 
+- [[2026-12-17/articles/01-openai__plugins|2026-12-17]]
 - [[2026-12-16/articles/01-openai__plugins|2026-12-16]]
 - [[2026-09-10/articles/09-openai__plugins|2026-09-10]]
 - [[2026-07-12/articles/07-openai__plugins|2026-07-12]]
@@ -22,6 +23,7 @@ appearances: 5
 
 ## 上榜历史
 
+- [[2026-12-17/daily|2026-12-17]] — 620 stars
 - [[2026-12-16/daily|2026-12-16]] — 621 stars
 - [[2026-09-10/daily|2026-09-10]] — 498 stars
 - [[2026-07-12/daily|2026-07-12]] — 29 stars
