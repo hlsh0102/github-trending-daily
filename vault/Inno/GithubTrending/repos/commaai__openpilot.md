@@ -5,7 +5,7 @@ tags:
 repo: commaai/openpilot
 language: Python
 first_seen: 2026-06-27
-appearances: 4
+appearances: 5
 ---
 
 # commaai/openpilot
@@ -14,6 +14,7 @@ appearances: 4
 
 ## 详细介绍历史
 
+- [[2026-12-18/articles/07-commaai__openpilot|2026-12-18]]
 - [[2026-06-30/articles/06-commaai__openpilot|2026-06-30]]
 - [[2026-06-29/articles/03-commaai__openpilot|2026-06-29]]
 - [[2026-06-28/articles/03-commaai__openpilot|2026-06-28]]
@@ -21,6 +22,7 @@ appearances: 4
 
 ## 上榜历史
 
+- [[2026-12-18/daily|2026-12-18]] — 218 stars
 - [[2026-06-30/daily|2026-06-30]] — 458 stars
 - [[2026-06-29/daily|2026-06-29]] — 266 stars
 - [[2026-06-28/daily|2026-06-28]] — 322 stars

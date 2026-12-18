@@ -5,7 +5,7 @@ tags:
 repo: BitterSecurity/Decepticon
 language: Python
 first_seen: 2026-12-05
-appearances: 5
+appearances: 6
 ---
 
 # BitterSecurity/Decepticon
@@ -14,6 +14,7 @@ appearances: 5
 
 ## 详细介绍历史
 
+- [[2026-12-18/articles/10-BitterSecurity__Decepticon|2026-12-18]]
 - [[2026-12-17/articles/06-BitterSecurity__Decepticon|2026-12-17]]
 - [[2026-12-16/articles/06-BitterSecurity__Decepticon|2026-12-16]]
 - [[2026-12-15/articles/01-BitterSecurity__Decepticon|2026-12-15]]
@@ -22,6 +23,7 @@ appearances: 5
 
 ## 上榜历史
 
+- [[2026-12-18/daily|2026-12-18]] — 1419 stars
 - [[2026-12-17/daily|2026-12-17]] — 2614 stars
 - [[2026-12-16/daily|2026-12-16]] — 2615 stars
 - [[2026-12-15/daily|2026-12-15]] — 1689 stars
