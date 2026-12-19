@@ -5,7 +5,7 @@ tags:
 repo: obra/superpowers
 language: Shell
 first_seen: 2026-05-29
-appearances: 49
+appearances: 50
 ---
 
 # obra/superpowers
@@ -14,6 +14,7 @@ appearances: 49
 
 ## 详细介绍历史
 
+- [[2026-12-19/articles/08-obra__superpowers|2026-12-19]]
 - [[2026-12-15/articles/06-obra__superpowers|2026-12-15]]
 - [[2026-12-04/articles/02-obra__superpowers|2026-12-04]]
 - [[2026-12-03/articles/02-obra__superpowers|2026-12-03]]
@@ -66,6 +67,7 @@ appearances: 49
 
 ## 上榜历史
 
+- [[2026-12-19/daily|2026-12-19]] — 712 stars
 - [[2026-12-15/daily|2026-12-15]] — 589 stars
 - [[2026-12-04/daily|2026-12-04]] — 904 stars
 - [[2026-12-03/daily|2026-12-03]] — 973 stars
