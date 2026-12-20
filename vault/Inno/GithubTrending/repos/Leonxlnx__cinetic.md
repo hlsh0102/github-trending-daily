@@ -5,7 +5,7 @@ tags:
 repo: Leonxlnx/cinetic
 language: TypeScript
 first_seen: 2026-12-19
-appearances: 1
+appearances: 2
 ---
 
 # Leonxlnx/cinetic
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-20/articles/02-Leonxlnx__cinetic|2026-12-20]]
 - [[2026-12-19/articles/02-Leonxlnx__cinetic|2026-12-19]]
 
 ## 上榜历史
 
+- [[2026-12-20/daily|2026-12-20]] — 1319 stars
 - [[2026-12-19/daily|2026-12-19]] — 677 stars

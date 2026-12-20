@@ -5,7 +5,7 @@ tags:
 repo: antirez/ds4
 language: C
 first_seen: 2026-08-04
-appearances: 1
+appearances: 2
 ---
 
 # antirez/ds4
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-20/articles/09-antirez__ds4|2026-12-20]]
 - [[2026-08-04/articles/09-antirez__ds4|2026-08-04]]
 
 ## 上榜历史
 
+- [[2026-12-20/daily|2026-12-20]] — 77 stars
 - [[2026-08-04/daily|2026-08-04]] — 384 stars
