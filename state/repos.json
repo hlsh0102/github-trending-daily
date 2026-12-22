@@ -41,7 +41,8 @@
       "2026-10-17",
       "2026-10-18",
       "2026-10-27",
-      "2026-10-28"
+      "2026-10-28",
+      "2026-12-22"
     ],
     "intro_zh": "ECC是一个用于提升AI编码助手（如Claude Code、Codex、Opencode、Cursor等）性能的代理工具优化系统。它通过技能、直觉、记忆、安全机制和以研究为先的开发方式，帮助开发者在编码过程中更高效地利用AI代理。该项目适合希望优化AI编码助手工作流、提升开发效率的软件工程师和技术团队。",
     "image_prompt_en": "",
@@ -1884,7 +1885,8 @@
       "2026-07-13",
       "2026-07-14",
       "2026-07-15",
-      "2026-07-16"
+      "2026-07-16",
+      "2026-12-22"
     ],
     "intro_zh": "Vibe-Trading 是一个基于 Python 的个人交易代理项目，旨在通过一条命令为用户提供全面的交易功能。它结合了 FastAPI 后端和 React 前端，支持用户自定义策略并自动执行交易操作。该项目适用于希望快速搭建自动化交易系统的个人投资者和开发者。",
     "image_prompt_en": "",
@@ -4418,7 +4420,8 @@
       "2026-10-17",
       "2026-10-18",
       "2026-10-19",
-      "2026-10-26"
+      "2026-10-26",
+      "2026-12-22"
     ],
     "intro_zh": "VoiceStudio 是一个开源且完全本地运行的语音工具集，旨在作为 ElevenLabs 的替代方案，无需账户、API 密钥或订阅即可使用。它支持语音克隆、语音设计、视频配音、听写、转录和有声书制作，并集成了 16 种文本转语音（TTS）引擎、11 种语音识别（ASR）引擎及 646 种语言目录。该项目面向需要在自有硬件（macOS、Windows、Linux 或 Docker）上处理长音频和隐私敏感语音任务的开发者与内容创作者。",
     "image_prompt_en": "",
@@ -6536,7 +6539,8 @@
     "appearances": [
       "2026-12-19",
       "2026-12-20",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "intro_zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
     "image_prompt_en": "",
@@ -6565,7 +6569,8 @@
     "appearances": [
       "2026-12-19",
       "2026-12-20",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "intro_zh": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
     "image_prompt_en": "",
@@ -6575,7 +6580,8 @@
     "first_seen": "2026-12-20",
     "appearances": [
       "2026-12-20",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "intro_zh": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
     "image_prompt_en": "",
@@ -6585,7 +6591,8 @@
     "first_seen": "2026-12-20",
     "appearances": [
       "2026-12-20",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "intro_zh": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
     "image_prompt_en": "",
@@ -6634,6 +6641,33 @@
       "2026-12-21"
     ],
     "intro_zh": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "openhackai/OpenHack": {
+    "first_seen": "2026-12-22",
+    "appearances": [
+      "2026-12-22"
+    ],
+    "intro_zh": "The #1 Open Source Pentest Harness",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "NVIDIA/garak": {
+    "first_seen": "2026-12-22",
+    "appearances": [
+      "2026-12-22"
+    ],
+    "intro_zh": "the LLM vulnerability scanner",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "scenario-labs/skills": {
+    "first_seen": "2026-12-22",
+    "appearances": [
+      "2026-12-22"
+    ],
+    "intro_zh": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
     "image_prompt_en": "",
     "image_path": ""
   }
