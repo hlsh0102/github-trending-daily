@@ -5,7 +5,7 @@ tags:
 repo: HKUDS/Vibe-Trading
 language: Python
 first_seen: 2026-06-29
-appearances: 7
+appearances: 8
 ---
 
 # HKUDS/Vibe-Trading
@@ -14,6 +14,7 @@ appearances: 7
 
 ## 详细介绍历史
 
+- [[2026-12-23/articles/06-HKUDS__Vibe-Trading|2026-12-23]]
 - [[2026-12-22/articles/07-HKUDS__Vibe-Trading|2026-12-22]]
 - [[2026-07-16/articles/06-HKUDS__Vibe-Trading|2026-07-16]]
 - [[2026-07-15/articles/06-HKUDS__Vibe-Trading|2026-07-15]]
@@ -24,6 +25,7 @@ appearances: 7
 
 ## 上榜历史
 
+- [[2026-12-23/daily|2026-12-23]] — 838 stars
 - [[2026-12-22/daily|2026-12-22]] — 311 stars
 - [[2026-07-16/daily|2026-07-16]] — 915 stars
 - [[2026-07-15/daily|2026-07-15]] — 1256 stars

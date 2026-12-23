@@ -5,7 +5,7 @@ tags:
 repo: alibaba/open-code-review
 language: Go
 first_seen: 2026-07-26
-appearances: 12
+appearances: 13
 ---
 
 # alibaba/open-code-review
@@ -14,6 +14,7 @@ appearances: 12
 
 ## 详细介绍历史
 
+- [[2026-12-23/articles/09-alibaba__open-code-review|2026-12-23]]
 - [[2026-11-18/articles/03-alibaba__open-code-review|2026-11-18]]
 - [[2026-11-16/articles/06-alibaba__open-code-review|2026-11-16]]
 - [[2026-11-15/articles/05-alibaba__open-code-review|2026-11-15]]
@@ -29,6 +30,7 @@ appearances: 12
 
 ## 上榜历史
 
+- [[2026-12-23/daily|2026-12-23]] — 63 stars
 - [[2026-11-18/daily|2026-11-18]] — 763 stars
 - [[2026-11-16/daily|2026-11-16]] — 691 stars
 - [[2026-11-15/daily|2026-11-15]] — 893 stars
