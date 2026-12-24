@@ -5,7 +5,7 @@ tags:
 repo: n8n-io/n8n
 language: TypeScript
 first_seen: 2026-08-23
-appearances: 1
+appearances: 2
 ---
 
 # n8n-io/n8n
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-24/articles/09-n8n-io__n8n|2026-12-24]]
 - [[2026-08-23/articles/07-n8n-io__n8n|2026-08-23]]
 
 ## 上榜历史
 
+- [[2026-12-24/daily|2026-12-24]] — 139 stars
 - [[2026-08-23/daily|2026-08-23]] — 149 stars

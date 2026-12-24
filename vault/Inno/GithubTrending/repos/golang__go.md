@@ -5,7 +5,7 @@ tags:
 repo: golang/go
 language: Go
 first_seen: 2026-06-07
-appearances: 1
+appearances: 2
 ---
 
 # golang/go
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-24/articles/06-golang__go|2026-12-24]]
 - [[2026-06-07/articles/10-golang__go|2026-06-07]]
 
 ## 上榜历史
 
+- [[2026-12-24/daily|2026-12-24]] — 45 stars
 - [[2026-06-07/daily|2026-06-07]] — 30 stars

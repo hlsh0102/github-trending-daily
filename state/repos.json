@@ -812,7 +812,8 @@
     "first_seen": "2026-06-07",
     "appearances": [
       "2026-06-07",
-      "2026-11-19"
+      "2026-11-19",
+      "2026-12-24"
     ],
     "intro_zh": "Svelte 是一种构建 Web 应用的新方式。它通过编译器将声明式组件转换为高效 JavaScript，从而精确更新 DOM。Svelte 适用于希望简化开发流程、提升应用性能的前端开发者。",
     "image_prompt_en": "",
@@ -844,7 +845,8 @@
   "golang/go": {
     "first_seen": "2026-06-07",
     "appearances": [
-      "2026-06-07"
+      "2026-06-07",
+      "2026-12-24"
     ],
     "intro_zh": "Go 是一种开源编程语言，旨在简化可靠、高效软件的构建过程。它由 Google 设计，结合了静态类型语言的安全性和动态类型语言的易用性，特别适合网络服务、并发处理和云原生应用的开发。该仓库包含 Go 编译器和标准库的源代码，是 Go 官方的主要开发仓库。",
     "image_prompt_en": "",
@@ -4064,7 +4066,8 @@
   "n8n-io/n8n": {
     "first_seen": "2026-08-23",
     "appearances": [
-      "2026-08-23"
+      "2026-08-23",
+      "2026-12-24"
     ],
     "intro_zh": "n8n 是一个公平代码（fair-code）许可的工作流自动化平台，支持可视化构建流程并与自定义代码结合，提供超过 1500 个集成，可用于构建和部署 AI 代理及多步骤自动化任务。它允许用户自托管或在云端运行，支持连接 OpenAI、Anthropic、Google 等主流模型，旨在帮助开发者和企业从原型到生产环境高效实现 AI 自动化，同时保持模型灵活性和企业级安全特性。",
     "image_prompt_en": "",
@@ -5480,7 +5483,8 @@
   "vllm-project/vllm": {
     "first_seen": "2026-10-22",
     "appearances": [
-      "2026-10-22"
+      "2026-10-22",
+      "2026-12-24"
     ],
     "intro_zh": "A high-throughput and memory-efficient inference and serving engine for LLMs",
     "image_prompt_en": "",
@@ -6694,6 +6698,60 @@
       "2026-12-23"
     ],
     "intro_zh": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "mlflow/mlflow": {
+    "first_seen": "2026-12-24",
+    "appearances": [
+      "2026-12-24"
+    ],
+    "intro_zh": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "pydantic/pydantic": {
+    "first_seen": "2026-12-24",
+    "appearances": [
+      "2026-12-24"
+    ],
+    "intro_zh": "Data validation using Python type hints",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "apache/kafka": {
+    "first_seen": "2026-12-24",
+    "appearances": [
+      "2026-12-24"
+    ],
+    "intro_zh": "Apache Kafka - A distributed event streaming platform",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "solidjs/solid": {
+    "first_seen": "2026-12-24",
+    "appearances": [
+      "2026-12-24"
+    ],
+    "intro_zh": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "dmlc/xgboost": {
+    "first_seen": "2026-12-24",
+    "appearances": [
+      "2026-12-24"
+    ],
+    "intro_zh": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "electron/electron": {
+    "first_seen": "2026-12-24",
+    "appearances": [
+      "2026-12-24"
+    ],
+    "intro_zh": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
     "image_prompt_en": "",
     "image_path": ""
   }
