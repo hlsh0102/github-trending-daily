@@ -5,7 +5,7 @@ tags:
 repo: stablyai/orca
 language: TypeScript
 first_seen: 2026-06-25
-appearances: 7
+appearances: 8
 ---
 
 # stablyai/orca
@@ -14,6 +14,7 @@ appearances: 7
 
 ## 详细介绍历史
 
+- [[2026-12-25/articles/06-stablyai__orca|2026-12-25]]
 - [[2026-10-22/articles/03-stablyai__orca|2026-10-22]]
 - [[2026-10-21/articles/03-stablyai__orca|2026-10-21]]
 - [[2026-10-20/articles/06-stablyai__orca|2026-10-20]]
@@ -24,6 +25,7 @@ appearances: 7
 
 ## 上榜历史
 
+- [[2026-12-25/daily|2026-12-25]] — 3035 stars
 - [[2026-10-22/daily|2026-10-22]] — 1541 stars
 - [[2026-10-21/daily|2026-10-21]] — 1565 stars
 - [[2026-10-20/daily|2026-10-20]] — 1590 stars

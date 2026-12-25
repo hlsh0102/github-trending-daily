@@ -1,0 +1,21 @@
+---
+tags:
+  - trending
+  - repo
+repo: google-gemini/demolab
+language: JavaScript
+first_seen: 2026-12-25
+appearances: 1
+---
+
+# google-gemini/demolab
+
+> Skills, prompts, and scripts used to build and reproduce Gemini model demos
+
+## 详细介绍历史
+
+- [[2026-12-25/articles/02-google-gemini__demolab|2026-12-25]]
+
+## 上榜历史
+
+- [[2026-12-25/daily|2026-12-25]] — 560 stars

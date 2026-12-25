@@ -911,7 +911,8 @@
       "2026-08-10",
       "2026-11-06",
       "2026-11-07",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-25"
     ],
     "intro_zh": "该仓库包含针对 Google 产品（如 Google Cloud）的智能体技能集（Agent Skills），旨在通过可复用的技能模块简化智能体的开发与集成。用户可以通过 npx 命令安装所需的技能，例如 Gemini API、AlloyDB 和 BigQuery 等。适用于希望利用 Google 生态构建智能体应用的开发者。",
     "image_prompt_en": "",
@@ -1685,7 +1686,8 @@
       "2026-10-19",
       "2026-10-20",
       "2026-10-21",
-      "2026-10-22"
+      "2026-10-22",
+      "2026-12-25"
     ],
     "intro_zh": "Orca 是一个用于管理并行 AI 代理的桌面和移动应用，支持同时运行 Codex、ClaudeCode、OpenCode 或 Pi 等编码代理，每个代理拥有独立的工作目录并统一追踪。它允许用户使用自己的订阅来调度多个代理协同工作，适合需要批量自动化编码任务的开发者。",
     "image_prompt_en": "",
@@ -3103,7 +3105,8 @@
       "2026-11-15",
       "2026-11-16",
       "2026-11-18",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-25"
     ],
     "intro_zh": "Open-source & free — Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in fine-tuned ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
     "image_prompt_en": "",
@@ -6686,7 +6689,8 @@
   "NVIDIA/NOCA": {
     "first_seen": "2026-12-23",
     "appearances": [
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-25"
     ],
     "intro_zh": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
     "image_prompt_en": "",
@@ -6752,6 +6756,60 @@
       "2026-12-24"
     ],
     "intro_zh": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "first_seen": "2026-12-25",
+    "appearances": [
+      "2026-12-25"
+    ],
+    "intro_zh": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "google-gemini/demolab": {
+    "first_seen": "2026-12-25",
+    "appearances": [
+      "2026-12-25"
+    ],
+    "intro_zh": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "earendil-works/pi": {
+    "first_seen": "2026-12-25",
+    "appearances": [
+      "2026-12-25"
+    ],
+    "intro_zh": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "kalil0321/reverse-api-engineer": {
+    "first_seen": "2026-12-25",
+    "appearances": [
+      "2026-12-25"
+    ],
+    "intro_zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "f/prompts.chat": {
+    "first_seen": "2026-12-25",
+    "appearances": [
+      "2026-12-25"
+    ],
+    "intro_zh": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "hacksider/Deep-Live-Cam": {
+    "first_seen": "2026-12-25",
+    "appearances": [
+      "2026-12-25"
+    ],
+    "intro_zh": "real time face swap and one-click video deepfake with only a single image",
     "image_prompt_en": "",
     "image_path": ""
   }
