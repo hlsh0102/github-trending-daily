@@ -3106,7 +3106,8 @@
       "2026-11-16",
       "2026-11-18",
       "2026-12-23",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "intro_zh": "Open-source & free — Battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in fine-tuned ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
     "image_prompt_en": "",
@@ -6708,7 +6709,8 @@
   "mlflow/mlflow": {
     "first_seen": "2026-12-24",
     "appearances": [
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-26"
     ],
     "intro_zh": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
     "image_prompt_en": "",
@@ -6762,7 +6764,8 @@
   "nextlevelbuilder/ui-ux-pro-max-skill": {
     "first_seen": "2026-12-25",
     "appearances": [
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "intro_zh": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
     "image_prompt_en": "",
@@ -6771,7 +6774,8 @@
   "google-gemini/demolab": {
     "first_seen": "2026-12-25",
     "appearances": [
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "intro_zh": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
     "image_prompt_en": "",
@@ -6789,7 +6793,8 @@
   "kalil0321/reverse-api-engineer": {
     "first_seen": "2026-12-25",
     "appearances": [
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-26"
     ],
     "intro_zh": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
     "image_prompt_en": "",
@@ -6810,6 +6815,51 @@
       "2026-12-25"
     ],
     "intro_zh": "real time face swap and one-click video deepfake with only a single image",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "first_seen": "2026-12-26",
+    "appearances": [
+      "2026-12-26"
+    ],
+    "intro_zh": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "Gamer92000/echo-dot-assist": {
+    "first_seen": "2026-12-26",
+    "appearances": [
+      "2026-12-26"
+    ],
+    "intro_zh": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "ccch1mneyyy/dsh-TUI": {
+    "first_seen": "2026-12-26",
+    "appearances": [
+      "2026-12-26"
+    ],
+    "intro_zh": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "pydantic/monty": {
+    "first_seen": "2026-12-26",
+    "appearances": [
+      "2026-12-26"
+    ],
+    "intro_zh": "A secure Python sandbox, written in Rust, for code written by AI.",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "armanlife/arman-vpn-client": {
+    "first_seen": "2026-12-26",
+    "appearances": [
+      "2026-12-26"
+    ],
+    "intro_zh": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
     "image_prompt_en": "",
     "image_path": ""
   }

@@ -5,7 +5,7 @@ tags:
 repo: mlflow/mlflow
 language: Python
 first_seen: 2026-12-24
-appearances: 1
+appearances: 2
 ---
 
 # mlflow/mlflow
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-26/articles/04-mlflow__mlflow|2026-12-26]]
 - [[2026-12-24/articles/01-mlflow__mlflow|2026-12-24]]
 
 ## 上榜历史
 
+- [[2026-12-26/daily|2026-12-26]] — 69 stars
 - [[2026-12-24/daily|2026-12-24]] — 14 stars

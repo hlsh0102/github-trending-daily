@@ -5,7 +5,7 @@ tags:
 repo: google-gemini/demolab
 language: JavaScript
 first_seen: 2026-12-25
-appearances: 1
+appearances: 2
 ---
 
 # google-gemini/demolab
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-26/articles/02-google-gemini__demolab|2026-12-26]]
 - [[2026-12-25/articles/02-google-gemini__demolab|2026-12-25]]
 
 ## 上榜历史
 
+- [[2026-12-26/daily|2026-12-26]] — 870 stars
 - [[2026-12-25/daily|2026-12-25]] — 560 stars
