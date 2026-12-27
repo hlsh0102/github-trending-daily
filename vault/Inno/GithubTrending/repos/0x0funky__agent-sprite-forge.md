@@ -1,0 +1,21 @@
+---
+tags:
+  - trending
+  - repo
+repo: 0x0funky/agent-sprite-forge
+language: Python
+first_seen: 2026-12-27
+appearances: 1
+---
+
+# 0x0funky/agent-sprite-forge
+
+> Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+
+## 详细介绍历史
+
+- [[2026-12-27/articles/02-0x0funky__agent-sprite-forge|2026-12-27]]
+
+## 上榜历史
+
+- [[2026-12-27/daily|2026-12-27]] — 512 stars

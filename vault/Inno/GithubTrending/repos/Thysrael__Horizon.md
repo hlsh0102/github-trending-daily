@@ -1,0 +1,21 @@
+---
+tags:
+  - trending
+  - repo
+repo: Thysrael/Horizon
+language: Python
+first_seen: 2026-12-27
+appearances: 1
+---
+
+# Thysrael/Horizon
+
+> 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
+
+## 详细介绍历史
+
+- [[2026-12-27/articles/01-Thysrael__Horizon|2026-12-27]]
+
+## 上榜历史
+
+- [[2026-12-27/daily|2026-12-27]] — 1276 stars
