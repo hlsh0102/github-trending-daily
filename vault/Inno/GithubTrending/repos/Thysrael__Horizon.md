@@ -5,7 +5,7 @@ tags:
 repo: Thysrael/Horizon
 language: Python
 first_seen: 2026-12-27
-appearances: 1
+appearances: 2
 ---
 
 # Thysrael/Horizon
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-28/articles/01-Thysrael__Horizon|2026-12-28]]
 - [[2026-12-27/articles/01-Thysrael__Horizon|2026-12-27]]
 
 ## 上榜历史
 
+- [[2026-12-28/daily|2026-12-28]] — 1579 stars
 - [[2026-12-27/daily|2026-12-27]] — 1276 stars

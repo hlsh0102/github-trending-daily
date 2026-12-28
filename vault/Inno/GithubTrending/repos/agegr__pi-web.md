@@ -5,7 +5,7 @@ tags:
 repo: agegr/pi-web
 language: TypeScript
 first_seen: 2026-07-24
-appearances: 1
+appearances: 2
 ---
 
 # agegr/pi-web
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-28/articles/10-agegr__pi-web|2026-12-28]]
 - [[2026-07-24/articles/10-agegr__pi-web|2026-07-24]]
 
 ## 上榜历史
 
+- [[2026-12-28/daily|2026-12-28]] — 200 stars
 - [[2026-07-24/daily|2026-07-24]] — 315 stars

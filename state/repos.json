@@ -720,7 +720,8 @@
       "2026-10-04",
       "2026-10-05",
       "2026-10-06",
-      "2026-10-27"
+      "2026-10-27",
+      "2026-12-28"
     ],
     "intro_zh": "Agent Reach 是一个开源命令行工具，旨在让 AI 代理无需付费 API 即可访问 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等多个网络平台的内容并进行搜索。该项目通过统一接口解决了主流社交平台和网站对 AI 代理设置的访问限制、认证复杂度和数据清洗问题，适合需要让 AI 代理具备互联网信息获取能力的开发者和技术用户。",
     "image_prompt_en": "",
@@ -1812,7 +1813,8 @@
     "first_seen": "2026-06-27",
     "appearances": [
       "2026-06-27",
-      "2026-06-29"
+      "2026-06-29",
+      "2026-12-28"
     ],
     "intro_zh": "MinerU 是一个开源工具，用于将 PDF 和 Office 文档等复杂文件转换为结构化的 Markdown 或 JSON 格式。它解决了大语言模型应用中非结构化文档难以直接使用的问题，特别适合需要将文档数据集成到智能工作流或 AI 训练管道的开发者。",
     "image_prompt_en": "",
@@ -3063,7 +3065,8 @@
   "agegr/pi-web": {
     "first_seen": "2026-07-24",
     "appearances": [
-      "2026-07-24"
+      "2026-07-24",
+      "2026-12-28"
     ],
     "intro_zh": "Pi Web 是 pi 编程代理的本地 Web 界面，用于读取本机会话文件并提供浏览器工作空间。它支持会话浏览、实时聊天、模型配置、技能管理和项目文件预览，使开发者在 CLI 之外拥有更清晰、结构化的交互方式。该项目面向使用 pi 代理进行编程开发、希望获得更友好图形操作界面的用户。",
     "image_prompt_en": "",
@@ -6779,7 +6782,8 @@
     "appearances": [
       "2026-12-25",
       "2026-12-26",
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ],
     "intro_zh": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
     "image_prompt_en": "",
@@ -6871,7 +6875,8 @@
   "Thysrael/Horizon": {
     "first_seen": "2026-12-27",
     "appearances": [
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ],
     "intro_zh": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
     "image_prompt_en": "",
@@ -6880,7 +6885,8 @@
   "0x0funky/agent-sprite-forge": {
     "first_seen": "2026-12-27",
     "appearances": [
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ],
     "intro_zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
     "image_prompt_en": "",
@@ -6889,7 +6895,8 @@
   "google/or-tools": {
     "first_seen": "2026-12-27",
     "appearances": [
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ],
     "intro_zh": "Google's Operations Research tools:",
     "image_prompt_en": "",
@@ -6910,6 +6917,33 @@
       "2026-12-27"
     ],
     "intro_zh": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "sergebulaev/linkedin-skills": {
+    "first_seen": "2026-12-28",
+    "appearances": [
+      "2026-12-28"
+    ],
+    "intro_zh": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "openai/whisper": {
+    "first_seen": "2026-12-28",
+    "appearances": [
+      "2026-12-28"
+    ],
+    "intro_zh": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "HeyPuter/everything": {
+    "first_seen": "2026-12-28",
+    "appearances": [
+      "2026-12-28"
+    ],
+    "intro_zh": "We're rebuilding and open-sourcing the world’s software from scratch.",
     "image_prompt_en": "",
     "image_path": ""
   }
