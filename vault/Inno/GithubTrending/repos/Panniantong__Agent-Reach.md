@@ -5,7 +5,7 @@ tags:
 repo: Panniantong/Agent-Reach
 language: Python
 first_seen: 2026-06-06
-appearances: 13
+appearances: 14
 ---
 
 # Panniantong/Agent-Reach
@@ -14,6 +14,7 @@ appearances: 13
 
 ## 详细介绍历史
 
+- [[2026-12-29/articles/09-Panniantong__Agent-Reach|2026-12-29]]
 - [[2026-12-28/articles/03-Panniantong__Agent-Reach|2026-12-28]]
 - [[2026-10-27/articles/10-Panniantong__Agent-Reach|2026-10-27]]
 - [[2026-10-06/articles/06-Panniantong__Agent-Reach|2026-10-06]]
@@ -30,6 +31,7 @@ appearances: 13
 
 ## 上榜历史
 
+- [[2026-12-29/daily|2026-12-29]] — 2232 stars
 - [[2026-12-28/daily|2026-12-28]] — 1913 stars
 - [[2026-10-27/daily|2026-10-27]] — 746 stars
 - [[2026-10-06/daily|2026-10-06]] — 1155 stars

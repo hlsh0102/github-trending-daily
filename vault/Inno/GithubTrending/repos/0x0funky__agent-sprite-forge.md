@@ -5,7 +5,7 @@ tags:
 repo: 0x0funky/agent-sprite-forge
 language: Python
 first_seen: 2026-12-27
-appearances: 2
+appearances: 3
 ---
 
 # 0x0funky/agent-sprite-forge
@@ -14,10 +14,12 @@ appearances: 2
 
 ## 详细介绍历史
 
+- [[2026-12-29/articles/01-0x0funky__agent-sprite-forge|2026-12-29]]
 - [[2026-12-28/articles/02-0x0funky__agent-sprite-forge|2026-12-28]]
 - [[2026-12-27/articles/02-0x0funky__agent-sprite-forge|2026-12-27]]
 
 ## 上榜历史
 
+- [[2026-12-29/daily|2026-12-29]] — 1492 stars
 - [[2026-12-28/daily|2026-12-28]] — 770 stars
 - [[2026-12-27/daily|2026-12-27]] — 512 stars
