@@ -5,7 +5,7 @@ tags:
 repo: thisnick/agent-wechat
 language: Rust
 first_seen: 2026-12-29
-appearances: 1
+appearances: 2
 ---
 
 # thisnick/agent-wechat
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2026-12-30/articles/04-thisnick__agent-wechat|2026-12-30]]
 - [[2026-12-29/articles/03-thisnick__agent-wechat|2026-12-29]]
 
 ## 上榜历史
 
+- [[2026-12-30/daily|2026-12-30]] — 1877 stars
 - [[2026-12-29/daily|2026-12-29]] — 841 stars

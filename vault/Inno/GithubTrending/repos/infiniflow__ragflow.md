@@ -5,7 +5,7 @@ tags:
 repo: infiniflow/ragflow
 language: Go
 first_seen: 2026-08-13
-appearances: 2
+appearances: 3
 ---
 
 # infiniflow/ragflow
@@ -14,10 +14,12 @@ appearances: 2
 
 ## 详细介绍历史
 
+- [[2026-12-30/articles/06-infiniflow__ragflow|2026-12-30]]
 - [[2026-08-15/articles/10-infiniflow__ragflow|2026-08-15]]
 - [[2026-08-13/articles/09-infiniflow__ragflow|2026-08-13]]
 
 ## 上榜历史
 
+- [[2026-12-30/daily|2026-12-30]] — 280 stars
 - [[2026-08-15/daily|2026-08-15]] — 473 stars
 - [[2026-08-13/daily|2026-08-13]] — 139 stars

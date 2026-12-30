@@ -5,7 +5,7 @@ tags:
 repo: pbakaus/impeccable
 language: JavaScript
 first_seen: 2026-06-02
-appearances: 15
+appearances: 16
 ---
 
 # pbakaus/impeccable
@@ -14,6 +14,7 @@ appearances: 15
 
 ## 详细介绍历史
 
+- [[2026-12-30/articles/09-pbakaus__impeccable|2026-12-30]]
 - [[2026-11-01/articles/07-pbakaus__impeccable|2026-11-01]]
 - [[2026-10-31/articles/03-pbakaus__impeccable|2026-10-31]]
 - [[2026-10-30/articles/03-pbakaus__impeccable|2026-10-30]]
@@ -32,6 +33,7 @@ appearances: 15
 
 ## 上榜历史
 
+- [[2026-12-30/daily|2026-12-30]] — 561 stars
 - [[2026-11-01/daily|2026-11-01]] — 1338 stars
 - [[2026-10-31/daily|2026-10-31]] — 2300 stars
 - [[2026-10-30/daily|2026-10-30]] — 2870 stars
