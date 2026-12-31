@@ -5,7 +5,7 @@ tags:
 repo: opendatalab/MinerU
 language: Python
 first_seen: 2026-06-27
-appearances: 4
+appearances: 5
 ---
 
 # opendatalab/MinerU
@@ -14,6 +14,7 @@ appearances: 4
 
 ## 详细介绍历史
 
+- [[2026-12-31/articles/10-opendatalab__MinerU|2026-12-31]]
 - [[2026-12-29/articles/10-opendatalab__MinerU|2026-12-29]]
 - [[2026-12-28/articles/06-opendatalab__MinerU|2026-12-28]]
 - [[2026-06-29/articles/09-opendatalab__MinerU|2026-06-29]]
@@ -21,6 +22,7 @@ appearances: 4
 
 ## 上榜历史
 
+- [[2026-12-31/daily|2026-12-31]] — 403 stars
 - [[2026-12-29/daily|2026-12-29]] — 1071 stars
 - [[2026-12-28/daily|2026-12-28]] — 963 stars
 - [[2026-06-29/daily|2026-06-29]] — 380 stars

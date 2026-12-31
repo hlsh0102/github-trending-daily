@@ -5,7 +5,7 @@ tags:
 repo: OpenBMB/VoxCPM
 language: Python
 first_seen: 2026-05-31
-appearances: 4
+appearances: 5
 ---
 
 # OpenBMB/VoxCPM
@@ -14,6 +14,7 @@ appearances: 4
 
 ## 详细介绍历史
 
+- [[2026-12-31/articles/04-OpenBMB__VoxCPM|2026-12-31]]
 - [[2026-06-17/articles/10-OpenBMB__VoxCPM|2026-06-17]]
 - [[2026-06-03/articles/07-OpenBMB__VoxCPM|2026-06-03]]
 - [[2026-06-01/articles/07-OpenBMB__VoxCPM|2026-06-01]]
@@ -21,6 +22,7 @@ appearances: 4
 
 ## 上榜历史
 
+- [[2026-12-31/daily|2026-12-31]] — 495 stars
 - [[2026-06-17/daily|2026-06-17]] — 408 stars
 - [[2026-06-03/daily|2026-06-03]] — 783 stars
 - [[2026-06-01/daily|2026-06-01]] — 635 stars

@@ -5,7 +5,7 @@ tags:
 repo: coreyhaines31/marketingskills
 language: JavaScript
 first_seen: 2026-07-14
-appearances: 5
+appearances: 6
 ---
 
 # coreyhaines31/marketingskills
@@ -14,6 +14,7 @@ appearances: 5
 
 ## 详细介绍历史
 
+- [[2026-12-31/articles/09-coreyhaines31__marketingskills|2026-12-31]]
 - [[2026-10-05/articles/03-coreyhaines31__marketingskills|2026-10-05]]
 - [[2026-10-03/articles/08-coreyhaines31__marketingskills|2026-10-03]]
 - [[2026-09-09/articles/06-coreyhaines31__marketingskills|2026-09-09]]
@@ -22,6 +23,7 @@ appearances: 5
 
 ## 上榜历史
 
+- [[2026-12-31/daily|2026-12-31]] — 313 stars
 - [[2026-10-05/daily|2026-10-05]] — 197 stars
 - [[2026-10-03/daily|2026-10-03]] — 140 stars
 - [[2026-09-09/daily|2026-09-09]] — 666 stars
