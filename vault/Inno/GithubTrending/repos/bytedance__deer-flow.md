@@ -5,7 +5,7 @@ tags:
 repo: bytedance/deer-flow
 language: Python
 first_seen: 2026-06-22
-appearances: 4
+appearances: 5
 ---
 
 # bytedance/deer-flow
@@ -14,6 +14,7 @@ appearances: 4
 
 ## 详细介绍历史
 
+- [[2027-01-01/articles/09-bytedance__deer-flow|2027-01-01]]
 - [[2026-09-08/articles/10-bytedance__deer-flow|2026-09-08]]
 - [[2026-06-24/articles/05-bytedance__deer-flow|2026-06-24]]
 - [[2026-06-23/articles/10-bytedance__deer-flow|2026-06-23]]
@@ -21,6 +22,7 @@ appearances: 4
 
 ## 上榜历史
 
+- [[2027-01-01/daily|2027-01-01]] — 376 stars
 - [[2026-09-08/daily|2026-09-08]] — 195 stars
 - [[2026-06-24/daily|2026-06-24]] — 739 stars
 - [[2026-06-23/daily|2026-06-23]] — 738 stars
