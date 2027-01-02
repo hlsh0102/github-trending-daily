@@ -5,7 +5,7 @@ tags:
 repo: AlexsJones/llmfit
 language: Rust
 first_seen: 2026-08-18
-appearances: 4
+appearances: 5
 ---
 
 # AlexsJones/llmfit
@@ -14,6 +14,7 @@ appearances: 4
 
 ## 详细介绍历史
 
+- [[2027-01-02/articles/05-AlexsJones__llmfit|2027-01-02]]
 - [[2026-12-14/articles/08-AlexsJones__llmfit|2026-12-14]]
 - [[2026-12-13/articles/07-AlexsJones__llmfit|2026-12-13]]
 - [[2026-09-11/articles/06-AlexsJones__llmfit|2026-09-11]]
@@ -21,6 +22,7 @@ appearances: 4
 
 ## 上榜历史
 
+- [[2027-01-02/daily|2027-01-02]] — 45 stars
 - [[2026-12-14/daily|2026-12-14]] — 553 stars
 - [[2026-12-13/daily|2026-12-13]] — 193 stars
 - [[2026-09-11/daily|2026-09-11]] — 258 stars

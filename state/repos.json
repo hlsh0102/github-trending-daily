@@ -1045,7 +1045,8 @@
       "2026-06-11",
       "2026-06-12",
       "2026-06-30",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "intro_zh": "Maigret 是一款开源工具，仅通过用户名即可在超过 3000 个网站上搜索该用户的账号，并收集网页上公开的个人信息。它无需 API 密钥，适用于安全研究人员、调查记者或任何需要根据单一用户名快速汇总数字足迹的人员。项目采用 Python 编写，支持定期更新站点列表以保持覆盖率。",
     "image_prompt_en": "",
@@ -2465,7 +2466,8 @@
       "2026-12-20",
       "2026-12-30",
       "2026-12-31",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "intro_zh": "这是一个为AI编程助手（如Claude）设计的技能集，来自资深开发者Matt Pocock的日常使用配置。与GSD、BMAD等强调流程自动化的方法不同，这些技能保持小巧、可组合，让工程师保留对开发过程的控制权。适用于希望借助AI辅助进行真实应用开发，而非仅限于简单原型或‘氛围编程’的专业开发者。",
     "image_prompt_en": "",
@@ -3615,7 +3617,8 @@
     "first_seen": "2026-08-09",
     "appearances": [
       "2026-08-09",
-      "2026-08-11"
+      "2026-08-11",
+      "2027-01-02"
     ],
     "intro_zh": "Ladybird 是一个真正独立的网络浏览器项目，目标是从零构建基于 Web 标准的全新浏览器引擎，不依赖 Chromium、Firefox 或 WebKit 等现有实现。该项目采用多进程架构，将渲染、图像解码、网络请求等分离到独立进程并加以沙箱隔离，以增强安全性。目前处于预 Alpha 阶段，仅适合开发者使用，支持 Linux、macOS、Windows（通过 WSL2）等平台。",
     "image_prompt_en": "",
@@ -3710,7 +3713,8 @@
       "2026-12-01",
       "2026-12-03",
       "2026-12-04",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "intro_zh": "Firecrawl 是一个用于大规模搜索、抓取和与网页交互的 API 服务。它旨在解决传统网页抓取工具在面对复杂网站时遇到的动态渲染、反爬虫机制等问题，提供稳定、高效的数据提取能力。该项目适合需要从互联网收集结构化数据的开发者和企业，例如构建 AI 训练数据集、监控市场信息或进行内容聚合。",
     "image_prompt_en": "",
@@ -3947,7 +3951,8 @@
       "2026-08-18",
       "2026-09-11",
       "2026-12-13",
-      "2026-12-14"
+      "2026-12-14",
+      "2027-01-02"
     ],
     "intro_zh": "llmfit 是一个用 Rust 编写的命令行工具，帮助用户从数百个模型和提供商中，快速找到适合自己硬件配置的大语言模型。通过一个命令，它能够评估并列出哪些模型可以在用户的设备上运行，避免用户手动比对模型参数与硬件规格。该工具适合需要在本地或自有硬件上部署大模型，但又担心性能不达标的开发者和技术用户。项目还提供了基准测试功能，用户可以测量并分享真实运行性能，以改进估算准确性。",
     "image_prompt_en": "",
@@ -6493,7 +6498,8 @@
     "appearances": [
       "2026-12-13",
       "2026-12-14",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "intro_zh": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
     "image_prompt_en": "",
@@ -7037,9 +7043,37 @@
   "physicsdolphin/nv-uefi-unlocker": {
     "first_seen": "2027-01-01",
     "appearances": [
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "intro_zh": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "t8y2/motty": {
+    "first_seen": "2027-01-02",
+    "appearances": [
+      "2027-01-02"
+    ],
+    "intro_zh": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "OpenBMB/MiniCPM-o": {
+    "first_seen": "2027-01-02",
+    "appearances": [
+      "2027-01-02"
+    ],
+    "intro_zh": "See, listen, and speak while thinking and acting.",
+    "image_prompt_en": "",
+    "image_path": ""
+  },
+  "google/osv-scanner": {
+    "first_seen": "2027-01-02",
+    "appearances": [
+      "2027-01-02"
+    ],
+    "intro_zh": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
     "image_prompt_en": "",
     "image_path": ""
   }

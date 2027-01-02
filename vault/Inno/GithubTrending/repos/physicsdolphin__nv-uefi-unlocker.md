@@ -5,7 +5,7 @@ tags:
 repo: physicsdolphin/nv-uefi-unlocker
 language: Rust
 first_seen: 2027-01-01
-appearances: 1
+appearances: 2
 ---
 
 # physicsdolphin/nv-uefi-unlocker
@@ -14,8 +14,10 @@ appearances: 1
 
 ## 详细介绍历史
 
+- [[2027-01-02/articles/01-physicsdolphin__nv-uefi-unlocker|2027-01-02]]
 - [[2027-01-01/articles/10-physicsdolphin__nv-uefi-unlocker|2027-01-01]]
 
 ## 上榜历史
 
+- [[2027-01-02/daily|2027-01-02]] — 1564 stars
 - [[2027-01-01/daily|2027-01-01]] — 1774 stars
